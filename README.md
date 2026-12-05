@@ -276,6 +276,27 @@ Distributed Celery + Redis architecture with dynamic resource pooling and auto-r
 
 ---
 
+## 🌐 Official Data Extraction Platforms (Vertical Intelligence Apps)
+
+Production-ready, open-source React 19 + TypeScript applications powered directly by GcrawlAI specialized vertical extractors:
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>📍 <a href="https://github.com/GramosoftAI/Local-Business-Data-Intelligence">Google Maps Data Extraction Platform</a></h3>
+<p><strong>Repository:</strong> <a href="https://github.com/GramosoftAI/Local-Business-Data-Intelligence"><code>GramosoftAI/Local-Business-Data-Intelligence</code></a></p>
+Extract structured Google Maps business profiles, canonical <code>place_id</code> &amp; <code>data_cid</code>, GPS coordinates, ratings, reviews, and live operating hours across 250+ country geo-proxies—complete with Recharts Bayesian scoring, Haversine white-space analysis, and CSV/JSON exports.
+</td>
+<td width="50%" valign="top">
+<h3>✈️ <a href="https://github.com/GramosoftAI/Flight-Price-Intelligence">Google Flights Data Extraction</a></h3>
+<p><strong>Repository:</strong> <a href="https://github.com/GramosoftAI/Flight-Price-Intelligence"><code>GramosoftAI/Flight-Price-Intelligence</code></a></p>
+Real-time airline fare extraction, competitor airfare benchmarking (Cheaper / Parity / Premium), dynamic ±1h to ±10h departure proximity windows, 7-day rolling fare matrices, and OTA rate parity intelligence powered by <code>POST /api/v1/google-flights</code>.
+</td>
+</tr>
+</table>
+
+---
+
 ## 🤝 Corporate Sponsors & Backers
 
 GcrawlAI is supported by open-source contributors and corporate partners. Sponsoring GcrawlAI gives your brand direct visibility in front of thousands of AI engineers and data platform architects.
